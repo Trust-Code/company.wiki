@@ -1,8 +1,18 @@
 ## Empresa
 
+Conheça um pouco mais sobre a Trustcode: [A empresa](https://www.trustcode.com.br/empresa)
+
+Odoo Gold Partner: [Odoo](https://www.trustcode.com.br/tecnologia)
+
 O que fazer no primeiro dia: 
 * Ler a Cultura da Empresa - link
 * Realizar os procedimentos administrativos
+
+## Nosso Produto
+
+* [Odoo](https://www.odoo.com)
+* [Odoo Brasil](https://github.com/Trust-Code/odoo-brasil/)
+* [Trustcode Apps](https://www.odoo.com/apps/modules/browse?author=TrustCode)
 
 
 ## RH
