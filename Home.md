@@ -1,9 +1,29 @@
 ## Empresa
 
+O que fazer no primeiro dia: 
+* Ler a Cultura da Empresa - link
+* Realizar os procedimentos administrativos
+
+
+## RH
+
+* [Horário de Trabalho]()
+* [Benefícios]()
+* [Plano de Carreira - Estágios]()
+
+
 ## Informações sobre o Odoo
 
 * List of curated resources about Odoo: [Awesome Odoo Brasil](https://github.com/Trust-Code/odoo-resources)
 * A curated list of awesome Odoo resources: [Awesome Odoo](https://github.com/dreispt/awesome-odoo)
+* Fórum Trustcode: [Perguntas](https://www.trustcode.com.br/forum/ajuda-1)
+* Fórum Odoo: [Perguntas](https://www.odoo.com/pt_BR/forum/help-1)
+* Instalação do Odoo: [Português](https://github.com/Trust-Code/Tutorial-Instalacao)
+* Instalação do Odoo: [Inglês](https://www.odoo.com/documentation/10.0/setup/install.html)
+* Documentação: [Desenvolvimento](https://www.odoo.com/documentation/11.0/)
+* Documentação: [Funcional](https://www.odoo.com/documentation/user/11.0/)
+* Valorização de Inventário no Odoo: [Métodos de custo](https://www.odoo.com/documentation/user/11.0/inventory/management/reporting/valuation_methods_continental.html)
+* Contabilidade: [Lançamentos no Odoo](https://www.odoo.com/documentation/user/11.0/accounting/overview/main_concepts/memento.html)
 
 
 ## Ferramentas
@@ -11,3 +31,6 @@
 * Desenvolvimento
     * [Atom](https://atom.io/)
     * [VsCode](https://code.visualstudio.com/)
+
+## Leituras Diversas
+* Python
