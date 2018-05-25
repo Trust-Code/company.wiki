@@ -5,7 +5,7 @@ Conheça um pouco mais sobre a Trustcode: [A empresa](https://www.trustcode.com.
 Odoo Gold Partner: [Odoo](https://www.trustcode.com.br/tecnologia)
 
 O que fazer no primeiro dia: 
-* Ler a Cultura da Empresa - link
+* Ler a Cultura da Empresa - [CultureCode](https://www.trustcode.com.br/cultura)
 * Realizar os procedimentos administrativos
 
 ## Nosso Produto
