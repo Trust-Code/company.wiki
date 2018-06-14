@@ -29,7 +29,7 @@ A avaliação é trimestral, realizada pelo gestor. São avaliadas as competênc
 Ao completar 3 meses, o colaborador será avaliado pela primeira vez. Nesta avaliação, ainda não é possível subir de nível. Com 6 meses ocorre a primeira avaliação, onde o trainee já poderá evoluir para o nível intermediário (a depender da suas avaliações em todas as competências). As próximas avaliações ocorrem com 9 e 12 meses de casa. Ao completar 12 meses o estagiário precisará ter completado suas evoluções (chegando a nível pleno) para ser estar apto a contratação.
 O que avaliamos na Trustcode:
 
-# Competências Organizacionais e Comportamental
+# Competências Organizacionais e Comportamentais
 
 ### Proatividade:
 
