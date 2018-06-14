@@ -64,3 +64,13 @@ Apresentar uma conduta ética, levando em conta o que é correto perante a socie
 1. Apresenta em 50% do tempo
 1. Normalmente apresenta
 1. Sempre apresenta
+
+# Competências Técnicas
+
+### Python:
+
+### Odoo:
+### Linux:
+### Banco de dados:
+### Inglês:
+### Procedimentos internos:
