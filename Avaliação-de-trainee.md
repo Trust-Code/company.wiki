@@ -1,14 +1,32 @@
 As avaliações de trainee ocorrem a cada três meses, até o período de 1 ano onde o trainee poderá ser efetivado ou será desligado da empresa.
 
 O trainee pode estar em um dos três níveis:
+
 * Junior
 * Intermediário
 * Pleno
 
-Todo trainee começa no nível Junior e tem até 6 meses para chegar ao nível intermediário, outros 6 meses para chegar ao nível Pleno, caso ele consiga obter o nível pleno nesses 12 meses o mesmo terá a oportunidade de ser contratado via CLT.
+Todo trainee começa no nível Junior e tem até 6 meses para chegar ao nível intermediário, outros 6 meses para chegar ao nível Pleno. Caso ele consiga obter o nível pleno nesses 12 meses o mesmo terá a oportunidade de ser contratado via CLT.
 
-A primeira mudança de nível também não acontecerá antes de seis meses, posteriormente a cada avaliação o trainee poderá atingir os outros níveis. ex: (6 meses ele atinge o nível intermediário, com 9 meses já pode atingir o nível pleno e ser contratado)
+### Bolsa e benefícios:
 
+O Trainee receberá uma bolsa de estágio, com valores conforme o nível que ele está, conforme abaixo:
+
+* Junior - R$ 1200,00 
+* Intermediário - R$ 1400,00
+* Pleno - 1700,00
+
+Os valores acima referenciados são para estágios de 6h/dia. Para estágios com menor quantidade de horas, o valor da bolsa será proporcional.
+
+Além do valor da bolsa, o trainee terá como benefícios:
+* Auxílio Vale Transporte: R$ 100,00 (depositado na conta, junto com a bolsa)
+* Vale Refeição OU Vale Alimentação: R$ 15,00 por dia trabalhado
+
+### Como funciona o processo de Avaliação:
+
+A avaliação é trimestral, realizada pelo gestor. São avaliadas as competências organizacionais e as técnicas (específicas por área do estágio). Após a avaliação o gestor prepara um feedback onde apresenta sua avaliação ao trainee de todos os pontos. Os gaps levantados geram um Plano de Sucesso, desenvolvidos pelo gestor e pelo trainee de ações a serem realizadas nos próximos 3 meses que facilitarão o desenvolvimento destas competências. 
+
+Ao completar 3 meses, o colaborador será avaliado pela primeira vez. Nesta avaliação, ainda não é possível subir de nível. Com 6 meses ocorre a primeira avaliação, onde o trainee já poderá evoluir para o nível intermediário (a depender da suas avaliações em todas as competências). As próximas avaliações ocorrem com 9 e 12 meses de casa. Ao completar 12 meses o estagiário precisará ter completado suas evoluções (chegando a nível pleno) para ser estar apto a contratação.
 O que avaliamos na Trustcode:
 
 # Competências Organizacionais e Comportamental
