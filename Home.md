@@ -7,7 +7,7 @@ Odoo Gold Partner: [Odoo](https://www.trustcode.com.br/tecnologia)
 O que fazer no primeiro dia: 
 * Ler a Cultura da Empresa - [CultureCode](https://www.trustcode.com.br/cultura)
 * Realizar os procedimentos administrativos
-* Estagiários devem começar por [aqui](https://github.com/Trust-Code/walkthrough-development)
+
 
 ## Nosso Produto
 
@@ -22,6 +22,16 @@ O que fazer no primeiro dia:
 * [Benefícios]()
 * [Plano de Carreira - Estágios]()
 
+
+## Primeiro dia na empresa
+
+### Se você trabalha no suporte
+
+* [Procedimentos e treinamento do suporte](https://github.com/Trust-Code/company/wiki/Passo-a-passo-do-suporte)
+
+### Se você trabalha no desenvolvimento
+
+* [Estagiários devem começar por aqui](https://github.com/Trust-Code/walkthrough-development)
 
 ## Informações sobre o Odoo
 
