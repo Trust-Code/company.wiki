@@ -2,6 +2,7 @@ Estes são os conhecimentos básicos que o suporte da Trustcode deve possuir.
 Favor seguir esta sequência ao iniciar seus estudos sobre Odoo.
 
 1. [Ler informações sobre o Suporte](https://github.com/Trust-Code/company/wiki/Procedimentos-Internos---Suporte)
+1. [Curso básico sobre Odoo - Perguntar usuário e senha](https://www.udemy.com/odoo-open-erp-basic-course/l)
 1.  [Aprender sobre Importação de dados](https://github.com/Trust-Code/company/wiki/Importa%C3%A7%C3%A3o-de-dados---Suporte)
 
 
