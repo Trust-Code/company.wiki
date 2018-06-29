@@ -20,7 +20,7 @@ O que fazer no primeiro dia:
 
 * [Horário de Trabalho]()
 * [Benefícios]()
-* [Plano de Carreira - Estágios]()
+* [Plano de Sucesso - Estágios]()
 
 
 ## Primeiro dia na empresa
